@@ -550,5 +550,13 @@
     "date": "2026-11-13",
     "width": 1500,
     "height": 2000
+  },
+  {
+    "city": "kuala-lumpur",
+    "src": "photos/kuala-lumpur/kuala-lumpur-01.jpeg",
+    "author": "Fleur",
+    "note": "Petronas Twin Towers",
+    "width": 1536,
+    "height": 2048
   }
 ]

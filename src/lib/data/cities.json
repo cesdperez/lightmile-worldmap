@@ -397,5 +397,12 @@
     "country": "BR",
     "lat": -25.5163,
     "lng": -54.5854
+  },
+  {
+    "id": "kuala-lumpur",
+    "name": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.1579,
+    "lng": 101.7116
   }
 ]
