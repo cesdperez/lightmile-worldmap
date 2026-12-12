@@ -558,5 +558,27 @@
     "note": "Petronas Twin Towers",
     "width": 1536,
     "height": 2048
+  },
+  {
+    "city": "nagano",
+    "src": "photos/nagano/nagano-01.jpeg",
+    "author": "@gabi.gabo.gualdesi",
+    "note": "Togakushi Shrine",
+    "width": 1491,
+    "height": 2048
+  },
+  {
+    "city": "monaco",
+    "src": "photos/monaco/monaco-01.jpeg",
+    "author": "Luc",
+    "width": 2048,
+    "height": 1536
+  },
+  {
+    "city": "monaco",
+    "src": "photos/monaco/monaco-02.jpeg",
+    "author": "Luc",
+    "width": 2048,
+    "height": 1536
   }
 ]
