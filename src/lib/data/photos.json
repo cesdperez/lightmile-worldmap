@@ -580,5 +580,29 @@
     "author": "Luc",
     "width": 2048,
     "height": 1536
+  },
+  {
+    "city": "dubai",
+    "src": "photos/dubai/dubai-01.jpeg",
+    "author": "Xing",
+    "note": "Burj Khalifa",
+    "width": 1239,
+    "height": 1600
+  },
+  {
+    "city": "dubai",
+    "src": "photos/dubai/dubai-02.jpeg",
+    "author": "Xing",
+    "note": "View from the Burj Khalifa",
+    "width": 1440,
+    "height": 1440
+  },
+  {
+    "city": "dubai",
+    "src": "photos/dubai/dubai-03.mp4",
+    "author": "Xing",
+    "note": "View from the Burj Khalifa",
+    "width": 848,
+    "height": 478
   }
 ]
